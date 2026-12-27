@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QLab Research</title>
+<meta name="description" content="QLab Research: research in high-dimensional statistics, machine learning theory and the statistical foundations of AI.">
+<style>
+  :root { --ink:#f3f0fa; --muted:#b9b0cc; --accent:#b57bff; --bg:#0b0810; --card:#191124; --line:#3a2657; color-scheme:dark; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { border-bottom:2px solid #7c3aed; background:#000; }
+  nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding-top:16px; padding-bottom:16px; }
+  nav a { color:var(--ink); text-decoration:none; margin-right:16px; }
+  nav a:hover { color:var(--accent); }
+  .logo { color:var(--accent) !important; font-weight:700; font-size:1.2rem; }
+  .hero { padding:80px 0 60px; }
+  h2 { color:var(--accent); }
+  h1 { font-family:Arial,Helvetica,sans-serif; font-size:clamp(2rem,6vw,3.2rem); line-height:1.15; max-width:720px; }
+  .hero p { color:var(--muted); font-size:1.15rem; max-width:600px; margin-top:16px; }
+  section { padding:40px 0; border-top:1px solid var(--line); }
+  h2 { font-family:Arial,Helvetica,sans-serif; margin-bottom:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px; }
+  .card h3 { margin-bottom:8px; font-size:1.05rem; }
+  .card p, .tag { color:var(--muted); }
+  .tag { font-size:.85rem; }
+  a { color:var(--accent); }
+  footer { border-top:1px solid var(--line); padding:24px 0; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="logo" href="#">QLab Research</a>
+    <div>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Mathematical and statistical foundations of machine learning</h1>
+    <p>QLab Research is an independent project studying how learning systems behave, why they generalise and when their conclusions can be trusted.</p>
+    <p>I am an aspiring researcher with a strong interest in machine learning and mathematics. I want to understand not only how learning algorithms work, but why, and I use this site to record my study and experiments.</p>
+  </div>
+
+  <section id="research">
+    <h2>Research Programme</h2>
+    <p>Our work rests on four connected foundations: probability theory, high-dimensional statistics, mathematical optimisation, and sequential and online methods. Together they provide the tools to analyse uncertainty, to study models whose number of parameters may rival or exceed the number of observations, to understand the algorithms that train them, and to make decisions as data arrive over time. We aim to extend this core towards causal inference and time series analysis.</p>
+    <br>
+    <div class="grid">
+      <div class="card"><h3>High-Dimensional Statistics</h3><p>Estimation and inference when the dimension is large relative to the sample size, including sparsity, regularisation, concentration inequalities and non-asymptotic guarantees.</p></div>
+      <div class="card"><h3>Machine Learning Theory</h3><p>Generalisation, sample complexity, optimisation dynamics and the limits of what can be learned from data.</p></div>
+      <div class="card"><h3>Statistical Foundations of AI</h3><p>Probabilistic principles for quantifying uncertainty, evaluating models and assessing the reliability of AI systems.</p></div>
+    </div>
+    <br>
+    <h2>Research Areas</h2>
+    <div class="grid">
+      <div class="card"><h3>Machine Learning</h3><p>Building and testing models that learn from real datasets.</p></div>
+      <div class="card"><h3>Deep Learning</h3><p>Training many-layered models on images, text and other complex data.</p></div>
+      <div class="card"><h3>Neural Networks</h3><p>Studying how network architecture and training affect behaviour.</p></div>
+      <div class="card"><h3>Statistics</h3><p>Measuring uncertainty and checking whether results are reliable.</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">In progress</span>
+        <h3>Your first project title</h3>
+        <p>What question are you asking, and what have you tried?</p>
+        <p><a href="https://github.com/">View code</a></p>
+      </div>
+      <div class="card">
+        <span class="tag">Planned</span>
+        <h3>Your next project title</h3>
+        <p>A short description of what you want to study.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 QLab Research</div></footer>
+</body>
+</html>
