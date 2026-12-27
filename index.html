@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quant Lab Research</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEwIDAgMjAwIDIwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiPgogIDxyZWN0IHg9IjEwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjE2IiBmaWxsPSIjMGIwODEwIi8+CiAgPCEtLSBtYXRyaXggYnJhY2tldHMgLS0+CiAgPHBhdGggZD0iTTUyIDM2IEgzNCBWMTY0IEg1MiBNMTY4IDM2IEgxODYgVjE2NCBIMTY4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iOCIvPgogIDwhLS0gM3gzIG1hdHJpeCBlbnRyaWVzOiB0aGUgb3V0ZXIgZWlnaHQgZm9ybSBhIFEgcmluZyAtLT4KICA8ZyBmaWxsPSIjYjU3YmZmIj4KICAgIDxjaXJjbGUgY3g9IjcwIiBjeT0iNjAiIHI9IjExIi8+PGNpcmNsZSBjeD0iMTEwIiBjeT0iNjAiIHI9IjExIi8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iNjAiIHI9IjExIi8+CiAgICA8Y2lyY2xlIGN4PSI3MCIgY3k9IjEwMCIgcj0iMTEiLz48Y2lyY2xlIGN4PSIxNTAiIGN5PSIxMDAiIHI9IjExIi8+CiAgICA8Y2lyY2xlIGN4PSI3MCIgY3k9IjE0MCIgcj0iMTEiLz48Y2lyY2xlIGN4PSIxMTAiIGN5PSIxNDAiIHI9IjExIi8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iMTQwIiByPSIxMSIvPgogIDwvZz4KICA8IS0tIHZlY3RvciBhcnJvdzogdGhlIHRhaWwgb2YgdGhlIFEgLS0+CiAgPHBhdGggZD0iTTExMCAxMDAgTDEzMCAxMjAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTM3IDEyNyBMMTI0IDEyMi41IEwxMzIuNSAxMTQgWiIgZmlsbD0iI2ZmZmZmZiIvPgogIDwvc3ZnPgo=">
 <meta name="description" content="Quant Lab Research: research in high-dimensional statistics, machine learning theory and the statistical foundations of AI.">
 <style>
   :root { --ink:#f3f0fa; --muted:#b9b0cc; --accent:#b57bff; --bg:#0b0810; --card:#191124; --line:#3a2657; color-scheme:dark; }
@@ -11,8 +12,8 @@
   html { scroll-behavior:smooth; }
   body { font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
   .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
-  header { border-bottom:2px solid #6b2cd8; background:#000; }
-  nav.wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding-top:16px; padding-bottom:16px; }
+  header { border-bottom:2px solid #7c3aed; background:#000; }
+  nav.wrap { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding-top:16px; padding-bottom:16px; }
   nav a { color:var(--ink); text-decoration:none; margin-right:16px; }
   nav a:hover { color:var(--accent); }
   .logo { color:var(--accent) !important; font-weight:700; font-size:1.2rem; }
@@ -23,7 +24,7 @@
   section { padding:40px 0; border-top:1px solid var(--line); }
   h2 { font-family:Arial,Helvetica,sans-serif; margin-bottom:20px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
-  .card { background:var(/workspaces/quantlabresearch--card); border:1px solid var(--line); border-radius:10px; padding:20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px; }
   .card h3 { margin-bottom:8px; font-size:1.05rem; }
   .card p, .tag { color:var(--muted); }
   .tag { font-size:.85rem; }
@@ -34,7 +35,7 @@
 <body>
 <header>
   <nav class="wrap">
-    <a class="logo" href="#">Quant Lab Research</a>
+    <a class="logo" href="#"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjAwIiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjIwMCI+CiAgPHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyMDAiIHJ4PSIxNiIgZmlsbD0iIzBiMDgxMCIvPgogIDwhLS0gbWF0cml4IGJyYWNrZXRzIC0tPgogIDxwYXRoIGQ9Ik01MiAzNiBIMzQgVjE2NCBINTIgTTE2OCAzNiBIMTg2IFYxNjQgSDE2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjgiLz4KICA8IS0tIDN4MyBtYXRyaXggZW50cmllczogdGhlIG91dGVyIGVpZ2h0IGZvcm0gYSBRIHJpbmcgLS0+CiAgPGcgZmlsbD0iI2I1N2JmZiI+CiAgICA8Y2lyY2xlIGN4PSI3MCIgY3k9IjYwIiByPSIxMSIvPjxjaXJjbGUgY3g9IjExMCIgY3k9IjYwIiByPSIxMSIvPjxjaXJjbGUgY3g9IjE1MCIgY3k9IjYwIiByPSIxMSIvPgogICAgPGNpcmNsZSBjeD0iNzAiIGN5PSIxMDAiIHI9IjExIi8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iMTAwIiByPSIxMSIvPgogICAgPGNpcmNsZSBjeD0iNzAiIGN5PSIxNDAiIHI9IjExIi8+PGNpcmNsZSBjeD0iMTEwIiBjeT0iMTQwIiByPSIxMSIvPjxjaXJjbGUgY3g9IjE1MCIgY3k9IjE0MCIgcj0iMTEiLz4KICA8L2c+CiAgPCEtLSB2ZWN0b3IgYXJyb3c6IHRoZSB0YWlsIG9mIHRoZSBRIC0tPgogIDxwYXRoIGQ9Ik0xMTAgMTAwIEwxMzAgMTIwIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTEzNyAxMjcgTDEyNCAxMjIuNSBMMTMyLjUgMTE0IFoiIGZpbGw9IiNmZmZmZmYiLz4KICA8dGV4dCB4PSIyMjAiIHk9IjEwOCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iODAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj5RdWFudDx0c3BhbiBmaWxsPSIjYjU3YmZmIj4gTGFiPC90c3Bhbj48L3RleHQ+CiAgPHRleHQgeD0iMjI0IiB5PSIxNDgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBsZXR0ZXItc3BhY2luZz0iOSIgZmlsbD0iI2I5YjBjYyI+UkVTRUFSQ0g8L3RleHQ+Cjwvc3ZnPgo=" alt="Quant Lab Research" width="185" height="56" style="display:block"></a>
     <div>
       <a href="#research">Research</a>
       <a href="#projects">Projects</a>
